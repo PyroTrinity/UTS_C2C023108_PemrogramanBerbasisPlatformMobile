@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.MyExpenseTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. (Warna utama untuk AppBar, tombol, dll.) -->
+        <item name="colorPrimary">@color/deep_pink</item>
+        <!-- Darker variant of the primary color. (Warna untuk status bar.) -->
+        <item name="colorPrimaryVariant">@color/maroon_dark</item>
+        <!-- Color for text and icons on top of the primary color. -->
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color. (Warna aksen, misal untuk Floating Action Button.) -->
+        <item name="colorSecondary">@color/maroon_dark</item>
+        <item name="colorSecondaryVariant">@color/light_pink</item>
+        <!-- Color for text and icons on top of the secondary color. -->
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+
+        <!-- Optional: Set a default window background color -->
+        <item name="android:windowBackground">@color/cream_white</item>
+    </style>
+</resources>

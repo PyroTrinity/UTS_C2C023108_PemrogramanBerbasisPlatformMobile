@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- New Color Palette -->
+    <color name="maroon_dark">#850E35</color>
+    <color name="deep_pink">#EE6983</color>
+    <color name="light_pink">#FFC4C4</color>
+    <color name="cream_white">#FCF5EE</color>
+
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
